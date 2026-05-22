@@ -86,6 +86,28 @@ Plenum Globe is built on top of [react-globe.gl](https://github.com/vasturiano/r
 
 Built with [Tauri 2](https://tauri.app/) (Rust) + React 18 + TypeScript + WebGL ([three.js](https://threejs.org/) / [react-globe.gl](https://github.com/vasturiano/react-globe.gl)).
 
+## License
+
+- **Sample data & documentation** in this repository: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, share, and adapt with attribution.
+- **Plenum Globe app**: Proprietary, one-time purchase. Available on the [product page](https://pixelplenum.com/plenum-globe.html) and the [Mac App Store](https://apps.apple.com/de/app/plenum-globe/id6762271980).
+
+See [LICENSE](LICENSE) for full details.
+
+## Support the Project
+
+If you find this useful, please **star this repo** — it helps others discover Plenum Globe. Found a great use case or have sample data to share? [Open an issue](https://github.com/helue6769-stefan/plenum-globe-public/issues) — we'd love to hear from you.
+
+## Related
+
+Looking for **flat map** visualizations instead of a 3D globe? Check out **[Plenum Atlas](https://github.com/helue6769-stefan/plenum-atlas-public)** — an interactive map dashboard for choropleth maps, data tables, and regional analysis. Same CSV workflow, same offline-first approach.
+
+| | |
+|---|---|
+| **Plenum Globe** (this repo) | 3D rotating globe — Choropleth, 3D Columns, Points, Arcs |
+| **[Plenum Atlas](https://github.com/helue6769-stefan/plenum-atlas-public)** | Flat map dashboard — Choropleth, Data Tables, Regional Drilldown |
+
+Both apps are available at [pixelplenum.com](https://pixelplenum.com).
+
 ---
 
 <p align="center">
