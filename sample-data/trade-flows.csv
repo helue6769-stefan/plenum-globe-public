@@ -1,0 +1,38 @@
+# Source: Approximate bilateral trade flows based on UN Comtrade 2023 data (in billion USD)
+# Best visualization mode: Arcs (Connection Arcs with values)
+Exporter,Exporter_ISO,Importer,Importer_ISO,Trade_Value_Billion_USD
+China,CN,United States,US,500.3
+United States,US,Canada,CA,352.1
+China,CN,Japan,JP,157.2
+United States,US,Mexico,MX,323.8
+Germany,DE,United States,US,161.4
+China,CN,South Korea,KR,162.8
+Japan,JP,United States,US,148.3
+China,CN,Germany,DE,118.6
+Mexico,MX,United States,US,475.6
+Canada,CA,United States,US,412.5
+South Korea,KR,China,CN,124.9
+Germany,DE,France,FR,121.3
+China,CN,Vietnam,VN,137.5
+Germany,DE,United Kingdom,GB,89.2
+Japan,JP,China,CN,132.4
+China,CN,India,IN,101.7
+United States,US,China,CN,148.8
+Saudi Arabia,SA,China,CN,65.8
+Australia,AU,China,CN,113.4
+United States,US,Japan,JP,80.6
+France,FR,Germany,DE,96.4
+United Kingdom,GB,United States,US,67.3
+India,IN,United States,US,87.1
+Vietnam,VN,United States,US,114.3
+Switzerland,CH,United States,US,73.9
+Netherlands,NL,Germany,DE,108.7
+Italy,IT,Germany,DE,72.5
+Brazil,BR,China,CN,89.4
+Russia,RU,China,CN,114.2
+United Arab Emirates,AE,India,IN,52.6
+Singapore,SG,China,CN,61.8
+Thailand,TH,United States,US,54.2
+Indonesia,ID,China,CN,58.3
+Malaysia,MY,Singapore,SG,47.1
+Taiwan,TW,China,CN,89.6

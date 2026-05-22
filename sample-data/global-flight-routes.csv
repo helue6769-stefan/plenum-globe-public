@@ -1,0 +1,43 @@
+# Source: Approximate major international flight routes (2024)
+# Best visualization mode: Arcs (Connection Arcs)
+Origin_Country,Origin_ISO,Destination_Country,Destination_ISO,Flights_Per_Week
+United States,US,United Kingdom,GB,1250
+United States,US,Canada,CA,2100
+United States,US,Mexico,MX,1800
+United States,US,Japan,JP,420
+United States,US,Germany,DE,560
+United States,US,France,FR,480
+United States,US,South Korea,KR,310
+United Kingdom,GB,Spain,ES,1400
+United Kingdom,GB,France,FR,980
+United Kingdom,GB,Germany,DE,870
+United Kingdom,GB,United Arab Emirates,AE,650
+Germany,DE,Spain,ES,720
+Germany,DE,Turkey,TR,890
+Germany,DE,Italy,IT,680
+France,FR,Morocco,MA,540
+France,FR,Algeria,DZ,380
+Japan,JP,South Korea,KR,640
+Japan,JP,China,CN,520
+Japan,JP,Thailand,TH,350
+China,CN,Thailand,TH,480
+China,CN,South Korea,KR,560
+China,CN,Japan,JP,520
+Australia,AU,New Zealand,NZ,450
+Australia,AU,Indonesia,ID,380
+Australia,AU,Singapore,SG,310
+United Arab Emirates,AE,India,IN,1100
+United Arab Emirates,AE,Pakistan,PK,620
+Singapore,SG,Malaysia,MY,780
+Singapore,SG,Indonesia,ID,540
+Singapore,SG,Thailand,TH,420
+Brazil,BR,Argentina,AR,380
+Brazil,BR,United States,US,280
+South Africa,ZA,United Kingdom,GB,180
+Turkey,TR,Germany,DE,890
+Turkey,TR,United Kingdom,GB,340
+India,IN,United Arab Emirates,AE,1100
+India,IN,Singapore,SG,380
+India,IN,Saudi Arabia,SA,520
+Qatar,QA,United Kingdom,GB,210
+Qatar,QA,India,IN,340
